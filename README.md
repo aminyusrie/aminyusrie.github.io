@@ -5,7 +5,7 @@ Amin Yahya’s portfolio showcases his work in HR operations, HR technology and 
 ## Website features
 
 - Explore a career timeline with expandable responsibilities for five employers.
-- Filter 19 case studies by category and explore the business challenge, Amin’s contribution, the solution and the impact of each project.
+- Review three selected projects covering Workday data quality, SLA monitoring automation and regional HR leadership.
 - Review professional skills, education and certifications.
 - Download the CV as a PDF, print the portfolio or connect on LinkedIn.
 - Switch between light and dark modes. The browser remembers the selected theme when local storage is available.
@@ -14,15 +14,15 @@ Amin Yahya’s portfolio showcases his work in HR operations, HR technology and 
 
 - **HTML5** structures the page with semantic sections, headings and navigation.
 - **CSS3** handles responsive layouts, colour themes, animations and print styles.
-- **Vanilla JavaScript** powers filters, expandable content, achievement counters and navigation highlights.
+- **Vanilla JavaScript** powers expandable responsibilities, achievement counters and navigation highlights.
 
 The site runs without external libraries or a build step.
 
 ## Responsive design and accessibility
 
-The project grid adapts from three columns on desktop to two on tablets and one on phones. On smaller screens, the portrait appears above the introduction.
+Project summaries stack below the skill and employer on phones. On smaller screens, the portrait appears above the introduction.
 
-Keyboard users can skip directly to the main content and follow visible focus indicators. Expandable controls communicate their state to screen readers. The site respects reduced-motion preferences, and all employment responsibilities and case studies remain readable with JavaScript disabled.
+Keyboard users can skip directly to the main content and follow visible focus indicators. Expandable controls communicate their state to screen readers. The site respects reduced-motion preferences, and all employment responsibilities and project summaries remain readable with JavaScript disabled.
 
 ## Run locally
 
