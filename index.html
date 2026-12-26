@@ -1,0 +1,2686 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Amin Yahya — HR operations, HR technology and shared services professional based in Malaysia.">
+    <title>Amin Yahya — People Operations & HR Technology</title>
+    <link rel="icon" href="data:,">
+    <noscript>
+      <style>
+        .theme, #contact button { display: none; }
+      </style>
+    </noscript>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f6f2;
+        --ink: #182b29;
+        --muted: #52635e;
+        --line: #d9ded6;
+        --accent: #226b56;
+        --card: #fffefa;
+        --inverse: #183b34;
+        --on: #f6f5ed
+      }
+
+      * {
+        box-sizing: border-box
+      }
+
+      html {
+        scroll-padding-top: 88px;
+        scroll-padding-bottom: 72px;
+      }
+
+      @media screen and (prefers-reduced-motion: no-preference) {
+        html {
+          scroll-behavior: smooth;
+        }
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif
+      }
+
+      /* Printed pages always use the light palette on white paper. */
+      @media screen {
+        body.dark {
+          color-scheme: dark;
+          --bg: #14211f;
+          --ink: #e8eee8;
+          --muted: #b0c2ba;
+          --line: #344940;
+          --accent: #9bdfb8;
+          --card: #1e302b;
+          --inverse: #243e35;
+          --on: #f6f5ed
+        }
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none
+      }
+
+      a:focus-visible,button:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 5px
+      }
+
+      a:hover {
+        text-decoration: underline;
+        text-underline-offset: 4px
+      }
+
+      button {
+        font: inherit;
+        cursor: pointer;
+        color: inherit
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line)
+      }
+
+      .scroll-progress {
+        position: absolute;
+        inset: 0 0 auto;
+        height: 2px;
+        background: var(--accent);
+        transform-origin: left;
+        transform: scaleX(0);
+        pointer-events: none;
+      }
+
+      .nav {
+        max-width: 1120px;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 28px;
+        gap: 18px
+      }
+
+      .brand {
+        font-size: 19px;
+        font-weight: 750;
+        letter-spacing: -.06em;
+        white-space: nowrap
+      }
+
+      .brand span {
+        color: var(--accent)
+      }
+
+      nav {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 600
+      }
+
+      nav a {
+        position: relative;
+      }
+
+      nav a::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 -4px;
+        height: 2px;
+        background: currentColor;
+        transform: scaleX(0);
+        transform-origin: left;
+      }
+
+      nav a:is(:hover, :focus-visible, [aria-current]) {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      nav a:is(:hover, :focus-visible, [aria-current])::after {
+        transform: scaleX(1);
+      }
+
+      .theme {
+        min-width: 94px;
+        border: 1px solid var(--line);
+        background: var(--card);
+        border-radius: 30px;
+        padding: 7px 13px;
+        font-size: 12px;
+        white-space: nowrap
+      }
+
+      .wrap {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 28px
+      }
+
+      .hero {
+        padding: 86px 0 68px;
+        display: grid;
+        grid-template-columns: 1.7fr 1fr;
+        gap: 55px;
+        align-items: center
+      }
+
+      .eyebrow,.kicker {
+        font-size: 11px;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        font-weight: 750;
+        color: var(--accent)
+      }
+
+      h1,h2,h3,p {
+        margin: 0
+      }
+
+      h1 {
+        font: 400 clamp(58px,9vw,108px)/.95 Georgia,serif;
+        letter-spacing: -.07em;
+        margin: 24px 0
+      }
+
+      h2 {
+        font: 400 clamp(35px,5vw,52px)/1.05 Georgia,serif;
+        letter-spacing: -.045em;
+        margin: 10px 0 20px
+      }
+
+      h3 {
+        line-height: 1.35;
+        font-size: 19px;
+        letter-spacing: -.025em
+      }
+
+      .lead {
+        font-size: clamp(20px,2.6vw,29px);
+        line-height: 1.35;
+        letter-spacing: -.035em;
+        margin-bottom: 18px;
+        max-width: 630px
+      }
+
+      .intro {
+        color: var(--muted);
+        max-width: 630px
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 30px
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 11px 19px;
+        border-radius: 5px;
+        font-size: 14px;
+        font-weight: 650;
+        border: 1px solid var(--line)
+      }
+
+      .primary {
+        background: var(--inverse);
+        color: var(--on);
+        border-color: var(--inverse)
+      }
+
+      .hero .profile-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: inherit;
+      }
+
+      .hero .download-cv {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .hero .download-cv:hover {
+        border-color: var(--accent);
+      }
+
+      @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+        .hero .download-cv svg {
+          transition: transform 180ms ease-out;
+        }
+
+        .hero .download-cv:hover svg {
+          transform: translateY(2px);
+        }
+      }
+
+      .hero-portrait {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+      }
+
+      .hero-card {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+      }
+
+      .hero-card small {
+        font-size: 11px;
+        letter-spacing: .13em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .hero-card p {
+        font-size: 15px;
+      }
+
+      @keyframes introduce {
+        from { opacity: 0; transform: translateY(9px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      @keyframes portrait-in {
+        from { opacity: 0; transform: scale(.985); }
+        to { opacity: 1; transform: scale(1); }
+      }
+
+      @media screen and (prefers-reduced-motion: no-preference) {
+        .hero > div > * {
+          animation: introduce 480ms ease-out backwards;
+        }
+
+        .hero h1 { animation-delay: 40ms; }
+        .hero .lead { animation-delay: 80ms; }
+        .hero .intro { animation-delay: 110ms; }
+        .hero .actions { animation-delay: 140ms; }
+        .hero .hero-card { animation-delay: 170ms; }
+
+        .hero-portrait {
+          animation: portrait-in 650ms ease-out 60ms backwards;
+        }
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 23px 0;
+        gap: 20px
+      }
+
+      .metric {
+        padding: 8px 16px 8px 0
+      }
+
+      .metric+.metric {
+        border-left: 1px solid var(--line);
+        padding-left: 22px
+      }
+
+      .metric strong {
+        display: block;
+        font: 400 47px/1.1 Georgia,serif;
+        color: var(--accent);
+        letter-spacing: -.06em
+      }
+
+      .metric span {
+        display: block;
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 8px
+      }
+
+      .section {
+        padding: 72px 0;
+        border-bottom: 1px solid var(--line)
+      }
+
+      .section-head {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+        align-items: end;
+        margin-bottom: 30px
+      }
+
+      .section-head p,.description {
+        color: var(--muted)
+      }
+
+      .about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px
+      }
+
+      .about p+p {
+        margin-top: 14px
+      }
+
+      .tiles {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 14px
+      }
+
+      .tile {
+        background: var(--card);
+        border: 1px solid var(--line);
+        padding: 23px;
+        border-radius: 6px
+      }
+
+      .tile .number {
+        font: 400 35px/1 Georgia,serif;
+        color: var(--accent);
+        margin: 8px 0 15px
+      }
+
+      .tile p {
+        font-size: 14px;
+        color: var(--muted);
+        margin-top: 12px
+      }
+
+      .tag {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: .1em;
+        font-weight: 700;
+        color: var(--accent)
+      }
+
+      .job {
+        display: grid;
+        grid-template-columns: 230px 1fr;
+        gap: 26px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line)
+      }
+
+      .job:last-child {
+        padding-bottom: 0
+      }
+
+      .job .time {
+        font-size: 13px;
+        color: var(--muted)
+      }
+
+      .job .company, .job .scope, .job h3 {
+        text-wrap: balance;
+      }
+
+      .job .company {
+        font-weight: 700;
+        color: var(--accent);
+        margin: 5px 0 8px
+      }
+
+      .job .scope {
+        font-size: 13px;
+        color: var(--muted)
+      }
+
+      .job .role-focus {
+        margin-top: 5px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .job-toggle {
+        margin-top: 16px;
+        min-height: 44px;
+        padding: 8px 15px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        background: transparent;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 650;
+      }
+
+      .job-toggle:hover {
+        border-color: var(--accent);
+        background: var(--card);
+      }
+
+      .job-toggle::after {
+        content: "";
+        display: inline-block;
+        width: 7px;
+        height: 7px;
+        margin: 0 2px 3px 14px;
+        border-right: 1.5px solid currentColor;
+        border-bottom: 1.5px solid currentColor;
+        transform: rotate(45deg);
+      }
+
+      .job-toggle[aria-expanded="true"]::after {
+        transform: translateY(3px) rotate(225deg);
+      }
+
+      .job ul {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--muted);
+      }
+
+      .job li:first-child {
+        margin-top: 16px;
+      }
+
+      .job li + li {
+        margin-top: 10px;
+      }
+
+      .job li::marker {
+        color: var(--accent);
+      }
+
+      @media screen {
+        .job .responsibilities {
+          display: grid;
+          grid-template-rows: 1fr;
+        }
+
+        .job .responsibilities ul {
+          min-height: 0;
+          overflow: hidden;
+        }
+
+        /* Only collapse the list when its button is available. */
+        .job-toggle:not([hidden])[aria-expanded="false"] + .responsibilities {
+          grid-template-rows: 0fr;
+          visibility: hidden;
+          opacity: 0;
+        }
+      }
+
+      @media screen and (prefers-reduced-motion: no-preference) {
+        .job .responsibilities {
+          transition: grid-template-rows 320ms ease, opacity 220ms ease, visibility 320ms;
+        }
+
+        .job-toggle::after {
+          transition: transform 300ms ease;
+        }
+      }
+
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 15px
+      }
+
+      .skill {
+        display: inline-block;
+        padding: 6px 11px;
+        font-size: 13px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: var(--card)
+      }
+
+      .edu-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px
+      }
+
+      .contact {
+        padding: 60px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px
+      }
+
+      .contact p {
+        color: var(--muted)
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--muted);
+        padding: 22px 0
+      }
+
+      .foot {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px
+      }
+
+      .skip {
+        position: absolute;
+        left: -999px
+      }
+
+      .skip:focus {
+        left: 20px;
+        top: 10px;
+        background: var(--card);
+        padding: 10px;
+        z-index: 20
+      }
+
+      @media(max-width:800px) {
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 25px;
+          padding: 50px 0
+        }
+
+        .hero-portrait {
+          grid-row: 1;
+          justify-self: center;
+          max-width: 280px;
+        }
+
+        .tiles {
+          grid-template-columns: 1fr 1fr
+        }
+
+        .section-head,.about {
+          grid-template-columns: 1fr;
+          gap: 10px
+        }
+
+        .job {
+          grid-template-columns: 170px 1fr
+        }
+
+        .metrics {
+          grid-template-columns: 1fr 1fr
+        }
+
+        .metric:nth-child(3) {
+          border-left: 0;
+          padding-left: 0
+        }
+
+        nav {
+          gap: 12px
+        }
+
+        nav a:nth-child(2),nav a:nth-child(3) {
+          display: none
+        }
+      }
+
+      @media(max-width:500px) {
+        .wrap,.nav {
+          padding-left: 19px;
+          padding-right: 19px
+        }
+
+        .nav {
+          gap: 9px
+        }
+
+        nav {
+          gap: 8px
+        }
+
+        nav a {
+          display: none
+        }
+
+        .hero {
+          padding-top: 46px
+        }
+
+        .metrics {
+          gap: 10px
+        }
+
+        .metric strong {
+          font-size: 40px
+        }
+
+        .metric+.metric {
+          padding-left: 12px
+        }
+
+        .metric:nth-child(3) {
+          padding-left: 0
+        }
+
+        .tiles,.edu-grid,.job {
+          grid-template-columns: 1fr;
+          gap: 12px
+        }
+
+        .section {
+          padding: 48px 0
+        }
+
+        .contact {
+          display: block;
+          padding: 48px 0
+        }
+
+        .contact .actions {
+          margin-top: 20px
+        }
+
+        .foot {
+          flex-direction: column
+        }
+
+      }
+
+      @media print {
+        .job-toggle {
+          display: none;
+        }
+
+        header,.actions,.theme,footer {
+          display: none
+        }
+
+        .hero {
+          padding: 10px 0;
+          grid-template-columns: 1fr
+        }
+
+        .hero-portrait, .hero-card {
+          display: none
+        }
+
+        .section {
+          padding: 20px 0
+        }
+
+        .job,.tile {
+          break-inside: avoid
+        }
+
+        body {
+          background: white;
+          color: black
+        }
+
+        .wrap {
+          max-width: none;
+          padding: 0
+        }
+
+        .metrics {
+          gap: 10px
+        }
+
+        h1 {
+          font-size: 58px
+        }
+      }
+
+      .hero-scope {
+        display: block;
+        margin-top: 10px;
+        letter-spacing: 0!important;
+        text-transform: none!important;
+        line-height: 1.5
+      }
+
+      .passion-head {
+        align-items: center
+      }
+
+      .passion-head h2 {
+        margin-bottom: 0
+      }
+
+      .value-panel {
+        background: var(--inverse);
+        color: var(--on);
+        padding: clamp(25px,5vw,55px);
+        border-radius: 6px
+      }
+
+      .value-panel .kicker,.value-index {
+        color: #b9e7ce
+      }
+
+      .value-panel h2 {
+        margin: 14px 0 19px
+      }
+
+      .value-intro {
+        max-width: 735px;
+        color: #d5e5dc
+      }
+
+      .value-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 35px;
+        margin-top: 26px
+      }
+
+      .value-grid article {
+        border-top: 1px solid #ffffff36;
+        padding: 23px 0
+      }
+
+      .value-index {
+        font-size: 12px;
+        letter-spacing: .1em;
+        font-weight: 700;
+        margin-bottom: 10px
+      }
+
+      .value-grid p {
+        font-size: 14px;
+        color: #d5e5dc;
+        margin: 9px 0 12px
+      }
+
+      .value-grid a {
+        display: inline-block;
+        color: #c4ebd5;
+        font-size: 12px;
+        font-weight: 650;
+        line-height: 1.5;
+        text-decoration: underline;
+        text-underline-offset: 3px
+      }
+
+      .value-note {
+        font-size: 12px;
+        color: #c8d9d0;
+        border-top: 1px solid #ffffff36;
+        padding-top: 15px
+      }
+
+      .value-panel a:focus-visible {
+        outline-color: #b9e7ce
+      }
+
+      @media(max-width:800px) {
+        .passion-head h2 {
+          margin-bottom: 10px
+        }
+
+        nav a:nth-child(4) {
+          display: none
+        }
+      }
+
+      @media(max-width:500px) {
+        .value-grid {
+          grid-template-columns: 1fr
+        }
+
+        .value-panel {
+          padding: 23px
+        }
+      }
+
+      @media print {
+        .value-panel {
+          background: white;
+          color: black;
+          padding: 0
+        }
+
+        .value-panel .kicker,.value-index,.value-grid p,.value-grid a,.value-intro,.value-note {
+          color: #333
+        }
+
+        .value-grid article,.value-note {
+          border-color: #ccc
+        }
+
+        .value-grid article {
+          break-inside: avoid
+        }
+      }
+
+      /* Projects & Case Studies */
+      .projects-heading, .project-meta {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .projects-heading {
+        flex-wrap: wrap;
+        row-gap: 8px;
+        margin: 10px 0 24px;
+      }
+
+      .projects-heading h2 {
+        margin: 0;
+        text-wrap: balance;
+      }
+
+      .project-count, .project-meta, .project-company {
+        color: var(--muted);
+        font-size: 13px;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .project-filters, .case-toggle {
+        display: none;
+      }
+
+      .project-filters {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 24px;
+      }
+
+      .project-filters button {
+        background: transparent;
+        border: 1px solid var(--line);
+        border-radius: 30px;
+        min-height: 40px;
+        padding: 7px 14px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      .project-filters button[aria-pressed="true"] {
+        background: var(--inverse);
+        color: var(--on);
+        border-color: var(--accent);
+      }
+
+      .project-summary {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--line);
+        background: var(--card);
+        border-radius: 6px;
+        padding: 22px;
+        margin-bottom: 16px;
+      }
+
+      .project-summary h3 {
+        margin: 16px 0 4px;
+        text-wrap: balance;
+      }
+
+      .project-result {
+        margin-top: auto;
+        padding-top: 24px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .project-result strong {
+        display: block;
+        margin-bottom: 6px;
+        font: 400 46px/1 Georgia, serif;
+        letter-spacing: -.045em;
+        color: var(--accent);
+      }
+
+      .case-toggle {
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 20px;
+        padding: 0;
+        min-height: 54px;
+        background: transparent;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 650;
+        border: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .case-toggle::after {
+        content: "";
+        width: 14px;
+        height: 14px;
+        margin-right: 3px;
+        background:
+          linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat,
+          linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
+      }
+
+      .case-toggle[aria-expanded="true"]::after {
+        transform: rotate(45deg);
+      }
+
+      .case-study dl {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+        margin: 0 0 16px;
+        padding: 24px;
+        background: var(--card);
+        border-left: 3px solid var(--accent);
+        border-radius: 0 6px 6px 0;
+      }
+
+      .case-study dt {
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .case-study dd {
+        margin: 6px 0 0;
+        font-size: 14px;
+      }
+
+      @media screen {
+        .projects-ready .project-filters, .projects-ready .case-toggle {
+          display: flex;
+        }
+
+        /* Fill the card row before placing its full-width case study. */
+        .projects-ready .project-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          grid-auto-flow: row dense;
+          column-gap: 16px;
+        }
+
+        .projects-ready .project:not([hidden]) {
+          display: contents;
+        }
+
+        .projects-ready .project-summary {
+          padding-bottom: 0;
+        }
+
+        .project.is-open .project-summary {
+          border-color: var(--accent);
+        }
+
+        .projects-ready .case-study {
+          grid-column: 1 / -1;
+          display: grid;
+          grid-template-rows: 1fr;
+        }
+
+        .projects-ready .case-study > div {
+          overflow: hidden;
+          min-height: 0;
+        }
+
+        .projects-ready .project:not(.is-open) .case-study {
+          grid-template-rows: 0fr;
+          visibility: hidden;
+          opacity: 0;
+        }
+      }
+
+      @media (hover: hover) {
+        .project-filters button:hover, .project-summary:hover {
+          border-color: var(--accent);
+        }
+
+        .case-toggle:hover {
+          text-decoration: underline;
+          text-underline-offset: 4px;
+        }
+      }
+
+      @media screen and (prefers-reduced-motion: no-preference) {
+        .case-toggle::after {
+          transition: transform 240ms ease;
+        }
+
+        .projects-ready .case-study {
+          transition: grid-template-rows 280ms ease, opacity 200ms, visibility 280ms;
+        }
+      }
+
+      @media screen and (max-width: 960px) {
+        .projects-ready .project-grid, .case-study dl {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media screen and (max-width: 600px) {
+        .projects-ready .project-grid, .case-study dl {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .case-study dl {
+          padding: 20px;
+          gap: 16px;
+        }
+
+        .project-filters button {
+          padding: 7px 11px;
+          min-height: 44px;
+        }
+
+        nav a[href="#projects"] {
+          display: inline;
+        }
+      }
+
+      @media print {
+        .project, .project[hidden] {
+          display: block;
+          break-inside: avoid;
+        }
+
+        .project-count {
+          display: none;
+        }
+
+        .project-summary, .case-study dl {
+          padding: 12px;
+          background: white;
+          color: black;
+        }
+
+        .project-result {
+          padding-top: 8px;
+        }
+
+        .project-result strong {
+          font-size: 28px;
+        }
+
+        .case-study dl {
+          grid-template-columns: 1fr 1fr;
+          gap: 12px;
+        }
+
+        #projects .tag, #projects .project-meta, #projects .project-company,
+        #projects .project-result, #projects strong, #projects dt, #projects .kicker {
+          color: #333;
+        }
+      }
+
+      /* Reserve space for the return link in the header when the side margin is narrow. */
+      .back-to-top, .count-frame {
+        display: none;
+      }
+
+      @media screen {
+        .back-to-top {
+          position: fixed;
+          z-index: 5;
+          right: clamp(14px, 2vw, 32px);
+          bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+          display: grid;
+          place-items: center;
+          width: 44px;
+          height: 44px;
+          border: 1px solid var(--accent);
+          border-radius: 50%;
+          color: var(--on);
+          background: var(--inverse);
+          visibility: hidden;
+          opacity: 0;
+        }
+
+        .back-to-top.is-visible {
+          visibility: visible;
+          opacity: 1;
+        }
+      }
+
+      @media screen and (max-width: 1250px) {
+        .back-to-top {
+          position: static;
+          flex-shrink: 0;
+          width: 36px;
+          height: 36px;
+          margin-right: auto;
+        }
+      }
+
+      @media screen and (min-width: 801px) and (max-width: 920px) {
+        nav {
+          gap: 14px;
+        }
+      }
+
+      @media screen and (max-width: 359px), screen and (min-width: 501px) and (max-width: 580px) {
+        .nav {
+          padding-inline: 12px;
+          gap: 6px;
+        }
+
+        nav {
+          gap: 8px;
+        }
+
+        .theme {
+          min-width: 84px;
+          padding-inline: 8px;
+        }
+      }
+
+      @media (hover: hover) {
+        .btn:hover, .theme:hover, #expertise .tile:hover {
+          border-color: var(--accent);
+          text-decoration: none;
+        }
+      }
+
+      @media screen and (prefers-reduced-motion: no-preference) {
+        /* Fade surfaces together without changing their size or position. */
+        body, header, footer, nav, nav a, .section, .tile, .skill, .value-panel,
+        .hero-card, .job, .case-study dl, .intro, .description, .tile p,
+        .job .role-focus, .job .scope, .job .time, .job ul, .project-company,
+        .project-result, .project-meta, .project-count, .metric span, .scroll-progress {
+          transition: background-color 220ms, border-color 220ms, color 220ms;
+        }
+
+        .btn, button, .project-summary, #expertise .tile {
+          transition: background-color 200ms, border-color 200ms, color 200ms, translate 180ms ease;
+        }
+
+        nav a::after {
+          transition: transform 180ms ease;
+        }
+
+        .back-to-top {
+          translate: 0 6px;
+          transition: opacity 180ms, visibility 180ms, translate 180ms, background-color 220ms;
+        }
+
+        .back-to-top.is-visible {
+          translate: 0 0;
+        }
+
+        /* The original figure holds its space and remains available to screen readers. */
+        .is-counting {
+          position: relative;
+          color: transparent !important;
+        }
+
+        .is-counting > .count-frame {
+          display: block;
+          position: absolute;
+          inset: 0;
+          margin: 0;
+          font: inherit;
+          color: var(--accent);
+          pointer-events: none;
+        }
+
+        .count-frame::before {
+          content: attr(data-value);
+        }
+      }
+
+      @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+        .project-summary:hover, #expertise .tile:hover {
+          translate: 0 -3px;
+        }
+
+        .btn:hover, .theme:hover, .job-toggle:hover,
+        .project-filters button:hover, .back-to-top.is-visible:hover {
+          translate: 0 -2px;
+        }
+
+        .btn:active, button:active, .back-to-top.is-visible:active {
+          translate: 0 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      // Restore the saved palette before the page is painted.
+      try {
+        if (localStorage.getItem('amin-theme') === 'dark') {
+          document.body.classList.add('dark');
+        }
+      } catch (e) {
+        // Storage can be disabled. The theme switch still works for this visit.
+      }
+    </script>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="scroll-progress" aria-hidden="true"></div>
+      <div class="nav">
+        <a href="#main" class="brand" aria-label="Amin Yahya home">amin<span>.</span>yahya</a>
+        <a class="back-to-top" href="#main" aria-label="Back to Top" title="Back to Top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20V4M5 11l7-7 7 7" />
+          </svg>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#impact">Impact</a>
+          <a href="#value">Value</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#expertise">Expertise</a>
+          <a href="#contact">Contact</a>
+          <button class="theme" id="theme" type="button">Dark mode</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="hero" aria-labelledby="name">
+        <div>
+          <div class="eyebrow">People operations / HR technology / Malaysia</div>
+          <h1 id="name">Amin Yahya<span style="color:var(--accent)">.</span></h1>
+          <p class="lead">Making people operations simpler, more reliable and more human.</p>
+          <p class="intro">HR Operations professional with 6+ years of experience in multinational shared services, employee lifecycle delivery, HR systems and continuous improvement across regional and global markets.</p>
+          <div class="actions">
+            <a class="btn primary" href="#value">Discover what I bring ↓</a>
+            <div class="profile-links">
+              <a class="btn" href="https://www.linkedin.com/in/aminyusrie/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a
+                class="btn download-cv"
+                href="Amin_Yahya_Public_CV.pdf"
+                download="Amin_Yahya_Public_CV.pdf"
+              >
+                <svg
+                  width="16" height="16" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+                </svg>
+                Download CV
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <small>Professional profile &nbsp; / &nbsp; AY</small>
+            <div>
+              <small>Currently</small>
+              <p>People &amp; Organization Operations Executive<br>Mars Foods Malaysia</p>
+              <small class="hero-scope">Malaysia, Singapore, Thailand &amp; Indonesia</small>
+            </div>
+          </aside>
+        </div>
+
+        <img
+          class="hero-portrait"
+          src="profile.webp"
+          alt="Portrait of Amin Yahya"
+          width="960"
+          height="1280"
+        >
+      </section>
+
+      <section class="metrics" aria-label="Career highlights">
+        <div class="metric">
+          <strong>6+</strong>
+          <span>Years of professional experience</span>
+        </div>
+        <div class="metric">
+          <strong>5</strong>
+          <span>Organisations I’ve worked with</span>
+        </div>
+        <div class="metric">
+          <strong>19</strong>
+          <span>Projects and achievements</span>
+        </div>
+        <div class="metric">
+          <strong>4</strong>
+          <span>Selected certifications</span>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="kicker">01 / About</div>
+        <h2>People, processes<br>and technology.</h2>
+        <div class="about">
+          <div>
+            <p>I work at the intersection of HR service delivery, HR information systems and operational excellence. My experience spans employee lifecycle administration, Total Rewards, HR data quality and cross-functional service delivery.</p>
+          </div>
+          <div class="description">
+            <p>I enjoy simplifying complex workflows, improving the reliability of employee records and using practical automation to make HR services more effective.</p>
+            <p>Based in Petaling Jaya, Malaysia, with experience supporting regional and global stakeholders.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="passion">
+        <div class="kicker">02 / My passion</div>
+        <div class="section-head passion-head">
+          <div>
+            <h2>Better systems.<br>Better people experiences.</h2>
+          </div>
+          <p>I am passionate about making HR operations simpler, smarter and more dependable — using technology and continuous improvement to make everyday work better for employees and the teams who support them.</p>
+        </div>
+        <div class="tiles">
+          <article class="tile">
+            <div class="tag">01 / Simplify</div>
+            <h3>Operational excellence</h3>
+            <p>I enjoy challenging unnecessary steps, finding the root cause of recurring issues and designing clearer, more consistent ways of working.</p>
+          </article>
+
+          <article class="tile">
+            <div class="tag">02 / Enable</div>
+            <h3>HR technology &amp; automation</h3>
+            <p>I am drawn to the intersection of people, systems and data: making better use of HR platforms and practical automation to reduce repetitive work.</p>
+          </article>
+
+          <article class="tile">
+            <div class="tag">03 / Grow</div>
+            <h3>People &amp; shared services leadership</h3>
+            <p>My long-term ambition is to lead HR operations and shared services teams that deliver reliable services, develop people and continuously improve at scale.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="impact">
+        <div class="section-head">
+          <div>
+            <div class="kicker">03 / Selected impact</div>
+            <h2>Turning operations<br>into outcomes.</h2>
+          </div>
+          <p>Selected improvements from my professional experience, as documented in my résumé.</p>
+        </div>
+        <div class="tiles">
+          <article class="tile">
+            <div class="tag">Mars · Process redesign</div>
+            <div class="number">Hiring</div>
+            <h3>Faster onboarding</h3>
+            <p>I redesigned how Talent Acquisition and HR Operations shared information, helping new hires get started sooner.</p>
+          </article>
+
+          <article class="tile">
+            <div class="tag">Mars · Data quality</div>
+            <div class="number">Workday</div>
+            <h3>More reliable HR data</h3>
+            <p>I standardised how teams managed employee records across markets, improving data accuracy and speeding up reporting.</p>
+          </article>
+
+          <article class="tile">
+            <div class="tag">Infosys · Automation</div>
+            <div class="number">SLA</div>
+            <h3>More timely case handling</h3>
+            <p>I automated service-level monitoring so teams could identify cases that needed attention and meet more deadlines.</p>
+          </article>
+
+          <article class="tile">
+            <div class="tag">BAE Systems · Shared services</div>
+            <div class="number">Global</div>
+            <h3>Simpler onboarding workflows</h3>
+            <p>I worked with shared services teams in the UK and US to reduce the time it took to process new hires.</p>
+          </article>
+
+          <article class="tile">
+            <div class="tag">Aker Solutions · HR systems</div>
+            <div class="number">SAP</div>
+            <h3>Benefits administration</h3>
+            <p>I helped automate benefits updates and led the development of an HR handbook and process guide for a regional office.</p>
+          </article>
+
+          <article class="tile">
+            <div class="tag">Mars · Workforce reporting</div>
+            <div class="number">HRIS</div>
+            <h3>Clearer workforce insights</h3>
+            <p>I brought workforce trends together in dashboards that helped regional teams make decisions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="value">
+        <div class="value-panel">
+          <div class="kicker">04 / Value to your organisation</div>
+          <h2>What you gain<br>when you hire me.</h2>
+          <p class="value-intro">An HR operations professional who combines hands-on service delivery with systems thinking. I bring an improvement mindset to everyday operations, with a focus on outcomes that matter to employees, HR teams and business leaders.</p>
+          <div class="value-grid">
+            <article>
+              <div class="value-index">01</div>
+              <h3>Faster, simpler service delivery</h3>
+              <p>Streamlined workflows, fewer unnecessary handoffs and clearer ownership can reduce processing delays and make employee services easier to navigate.</p>
+              <a href="#impact">Faster onboarding at Mars ↗</a>
+            </article>
+
+            <article>
+              <div class="value-index">02</div>
+              <h3>Reliable HR data &amp; stronger controls</h3>
+              <p>Consistent employee records and careful validation help teams produce reliable reports and prepare for compliance reviews.</p>
+              <a href="#impact">Improving Workday data quality at Mars ↗</a>
+            </article>
+
+            <article>
+              <div class="value-index">03</div>
+              <h3>Less manual work, better service visibility</h3>
+              <p>Practical automation and proactive case monitoring help teams identify bottlenecks, prioritise workload and focus on resolving issues.</p>
+              <a href="#impact">Automated case monitoring at Infosys ↗</a>
+            </article>
+
+            <article>
+              <div class="value-index">04</div>
+              <h3>Scalable regional HR operations</h3>
+              <p>Experience across regional and global shared services helps me build consistent processes while adapting to local requirements and working across functions.</p>
+              <a href="#impact">Streamlining onboarding at BAE Systems ↗</a>
+            </article>
+          </div>
+          <p class="value-note">These examples illustrate how I work. Results depend on the organisation, its systems and its operating context.</p>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="kicker">05 / Experience</div>
+        <h2>My career journey.</h2>
+
+        <article class="job">
+          <div>
+            <div class="time">Jan 2025 – Present</div>
+            <div class="company" id="mars-company">Mars Foods Malaysia Sdn. Bhd.</div>
+            <div class="scope">Malaysia, Singapore, Thailand &amp; Indonesia</div>
+          </div>
+          <div>
+            <h3>People &amp; Organization Operations Executive</h3>
+            <p class="role-focus">Employee lifecycle, HR systems and training administration</p>
+            <button
+              type="button"
+              class="job-toggle"
+              aria-expanded="false"
+              aria-controls="mars-responsibilities"
+              aria-describedby="mars-company"
+              hidden
+            >View Responsibilities</button>
+            <div class="responsibilities" id="mars-responsibilities">
+              <ul>
+                <li>Manage HR operations across Malaysia, Singapore, Thailand and Indonesia in line with company policies and local regulations.</li>
+                <li>Coordinate training funding, claims, vendor relationships and budget tracking.</li>
+                <li>Maintain accurate employee records in Workday and other HR information systems.</li>
+                <li>Support payroll and benefits administration, statutory reporting and employee records.</li>
+                <li>Manage employee lifecycle activities, including onboarding, offboarding, and contract management.</li>
+                <li>Coordinate pre-hiring processes such as interview scheduling and offer documentation in partnership with the Talent Acquisition team.</li>
+                <li>Act as the primary contact for employee inquiries and escalation requests via email, ensuring timely and accurate resolutions.</li>
+                <li>Coordinate onboarding, work passes and employment documentation for international employees.</li>
+                <li>Manage contractor workforce end-to-end processes, including onboarding, renewals, extensions, offboarding, and HR data tracking.</li>
+                <li>Support regional HR projects, compliance reviews and process improvements.</li>
+                <li>Prepare and analyse workforce and training reports for regional teams.</li>
+                <li>Work with colleagues across departments and with external vendors to deliver HR services.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <div>
+            <div class="time">Aug 2022 – Dec 2024</div>
+            <div class="company" id="infosys-company">Infosys BPM Limited</div>
+            <div class="scope">Asia Pacific</div>
+          </div>
+          <div>
+            <h3>Senior Process Executive – Total Rewards</h3>
+            <p class="role-focus">Regional compensation and benefits support</p>
+            <button
+              type="button"
+              class="job-toggle"
+              aria-expanded="false"
+              aria-controls="infosys-responsibilities"
+              aria-describedby="infosys-company"
+              hidden
+            >View Responsibilities</button>
+            <div class="responsibilities" id="infosys-responsibilities">
+              <ul>
+                <li>Supported compensation and benefits services across Asia Pacific.</li>
+                <li>Reviewed job requisitions and offers for market competitiveness and internal equity.</li>
+                <li>Checked the accuracy and consistency of Total Rewards data in Workday and other HR systems.</li>
+                <li>Administered compensation changes and incentive programmes in line with company policy.</li>
+                <li>Worked with HR and Finance colleagues to resolve complex questions about pay and benefits.</li>
+                <li>Collaborated with rewards specialists on data quality, documentation and policy alignment.</li>
+                <li>Supported annual compensation reviews and maintained accurate records.</li>
+                <li>Used systems analysis, reporting and cross-functional collaboration to improve HR processes.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <div>
+            <div class="time">Sep 2021 – Aug 2022</div>
+            <div class="company" id="bae-company">BAE Systems Digital Intelligence Malaysia Sdn. Bhd.</div>
+            <div class="scope">Global (Americas, EMEA &amp; APAC)</div>
+          </div>
+          <div>
+            <h3>HR Operations Administrator</h3>
+            <p class="role-focus">Global HR shared services and employee data management</p>
+            <button
+              type="button"
+              class="job-toggle"
+              aria-expanded="false"
+              aria-controls="bae-responsibilities"
+              aria-describedby="bae-company"
+              hidden
+            >View Responsibilities</button>
+            <div class="responsibilities" id="bae-responsibilities">
+              <ul>
+                <li>Delivered end-to-end HR Shared Services support covering onboarding, workforce administration, and data management for employees across global regions (AMER, EMEA &amp; APAC).</li>
+                <li>Administered new-hire onboarding, background checks, and employment-contract processes, ensuring compliance with local and international HR policies.</li>
+                <li>Maintained employee records in SAP HR and personnel files to support accurate reporting and audit readiness.</li>
+                <li>Coordinated contract changes, extensions and offboarding with regional HR and recruitment teams.</li>
+                <li>Worked with regional shared services teams to standardise procedures and share good practices.</li>
+                <li>Tested HR system updates with colleagues to improve automation and reliability.</li>
+                <li>Prepared reports and dashboards to support workforce decisions and compliance reviews.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <div>
+            <div class="time">Aug 2020 – Sep 2021</div>
+            <div class="company" id="aneka-company">Aneka Retail (M) Sdn. Bhd.</div>
+            <div class="scope">Retail Operations, Administration &amp; HR Support</div>
+          </div>
+          <div>
+            <h3>Junior Leasing Officer / Assistant Supervisor</h3>
+            <p class="role-focus">Tenant services and retail HR administration</p>
+            <button
+              type="button"
+              class="job-toggle"
+              aria-expanded="false"
+              aria-controls="aneka-responsibilities"
+              aria-describedby="aneka-company"
+              hidden
+            >View Responsibilities</button>
+            <div class="responsibilities" id="aneka-responsibilities">
+              <ul>
+                <li>Managed tenant agreements, including offer letters, renewals and invoicing.</li>
+                <li>Supported HR and administrative functions such as leave management, staff documentation, and onboarding logistics for new retail associates.</li>
+                <li>Worked with HR and Finance to keep employment and attendance records accurate.</li>
+                <li>Coordinated with service providers and public agencies to keep retail operations running smoothly.</li>
+                <li>Assisted in preparing monthly operational and budget reports, ensuring accurate recordkeeping and data consistency.</li>
+                <li>Maintained centralized documentation and correspondence between departments to enhance data accessibility and workflow efficiency.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <div>
+            <div class="time">Jul 2019 – Apr 2020</div>
+            <div class="company" id="aker-company">Aker Solutions Malaysia Sdn. Bhd.</div>
+            <div class="scope">Asia Pacific assignment</div>
+          </div>
+          <div>
+            <h3>HR Advisor / HR Trainee</h3>
+            <p class="role-focus">Benefits, HR documentation and process improvement</p>
+            <button
+              type="button"
+              class="job-toggle"
+              aria-expanded="false"
+              aria-controls="aker-responsibilities"
+              aria-describedby="aker-company"
+              hidden
+            >View Responsibilities</button>
+            <div class="responsibilities" id="aker-responsibilities">
+              <ul>
+                <li>Supported regional HR service delivery, compensation and benefits administration and data management across Asia Pacific.</li>
+                <li>Assisted with market benchmarking, benefits reviews and policy documentation.</li>
+                <li>Communicated changes to compensation and benefits policies across the region.</li>
+                <li>Researched regional pay and benefits trends to support annual reviews.</li>
+                <li>Maintained and validated employee records in SAP to support accurate reporting.</li>
+                <li>Prepared documentation and supported follow-up work for HR compliance reviews.</li>
+                <li>Worked with HR and rewards colleagues to standardise processes and automate tasks in SAP.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="kicker">Portfolio / 5 employers</div>
+        <div class="projects-heading">
+          <h2 id="projects-title">Projects &amp; Case Studies</h2>
+          <p class="project-count" role="status" aria-atomic="true">19 of 19 projects</p>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" aria-pressed="true">All</button>
+          <button type="button" aria-pressed="false">HR Transformation</button>
+          <button type="button" aria-pressed="false">Automation</button>
+          <button type="button" aria-pressed="false">Governance &amp; Compliance</button>
+          <button type="button" aria-pressed="false">Analytics</button>
+          <button type="button" aria-pressed="false">Employee Experience</button>
+          <button type="button" aria-pressed="false">Total Rewards</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Governance &amp; Compliance</span>
+                <span aria-hidden="true">01</span>
+              </div>
+              <h3 id="training-fund-title">Training Fund Management</h3>
+              <p class="project-company">Mars Foods Malaysia</p>
+              <p class="project-result">
+                <strong>Funding</strong>
+                Planning and tracking helped teams make use of available training funds.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="training-fund-case" aria-describedby="training-fund-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="training-fund-case" role="region" aria-labelledby="training-fund-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Make effective use of training funds while meeting programme requirements.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I led regional training fund management.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I planned expenditure, tracked fund use and prepared reports.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The work helped the organisation use available funds for employee training.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">HR Transformation</span>
+                <span aria-hidden="true">02</span>
+              </div>
+              <h3 id="workday-title">Workday Adoption</h3>
+              <p class="project-company">Mars Foods Malaysia</p>
+              <p class="project-result">
+                <strong>Workday</strong>
+                Teams maintained more accurate records and prepared reports faster.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="workday-case" aria-describedby="workday-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="workday-case" role="region" aria-labelledby="workday-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Help teams in different markets manage HR data consistently.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I led the adoption of Workday across several markets.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I standardised how teams handled HR data in Workday.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>More consistent records improved data quality and helped teams prepare reports faster.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Governance &amp; Compliance</span>
+                <span aria-hidden="true">03</span>
+              </div>
+              <h3 id="audit-title">Audit Preparation and Compliance</h3>
+              <p class="project-company">Mars Foods Malaysia</p>
+              <p class="project-result">
+                <strong>Readiness</strong>
+                HR and Finance worked together to support compliance reviews.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="audit-case" aria-describedby="audit-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="audit-case" role="region" aria-labelledby="audit-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Coordinate HR and Finance work during compliance reviews.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I supported both teams during internal and external audits.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>We used corporate governance standards and statutory requirements to guide our work.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The collaboration supported audit readiness across both teams.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Employee Experience</span>
+                <span aria-hidden="true">04</span>
+              </div>
+              <h3 id="onboarding-title">Employee Experience Enhancement</h3>
+              <p class="project-company">Mars Foods Malaysia</p>
+              <p class="project-result">
+                <strong>Hiring</strong>
+                New hires completed onboarding sooner.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="onboarding-case" aria-describedby="onboarding-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="onboarding-case" role="region" aria-labelledby="onboarding-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Shorten the time it took to onboard new hires.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I redesigned how Talent Acquisition and HR Operations coordinated onboarding.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I revised how the two teams shared information during onboarding.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Onboarding took less time and new-hire satisfaction improved.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Analytics</span>
+                <span aria-hidden="true">05</span>
+              </div>
+              <h3 id="regional-reporting-title">Regional HR Reporting</h3>
+              <p class="project-company">Mars Foods Malaysia</p>
+              <p class="project-result">
+                Regional teams could review workforce trends in one place.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="regional-reporting-case" aria-describedby="regional-reporting-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="regional-reporting-case" role="region" aria-labelledby="regional-reporting-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Give regional teams a clearer view of workforce trends.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I developed dashboards for teams across the region.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I brought workforce and training information together in regular reports.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Regional teams could use the dashboards to inform workforce decisions.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Analytics</span>
+                <span aria-hidden="true">06</span>
+              </div>
+              <h3 id="stakeholder-feedback-title">Stakeholder Feedback Analysis</h3>
+              <p class="project-company">Infosys BPM</p>
+              <p class="project-result">
+                Teams could use recurring themes in feedback to identify process improvements.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="stakeholder-feedback-case" aria-describedby="stakeholder-feedback-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="stakeholder-feedback-case" role="region" aria-labelledby="stakeholder-feedback-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Identify patterns in concerns raised by stakeholders.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I worked with shared services colleagues to bring feedback together.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I analysed common themes and identified opportunities to improve processes.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The findings gave colleagues a basis for deciding which processes to improve.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Automation</span>
+                <span aria-hidden="true">07</span>
+              </div>
+              <h3 id="sla-title">Service-Level Monitoring Automation</h3>
+              <p class="project-company">Infosys BPM</p>
+              <p class="project-result">
+                <strong>SLA</strong>
+                Automated monitoring helped teams meet service commitments.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="sla-case" aria-describedby="sla-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="sla-case" role="region" aria-labelledby="sla-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Track HR service requests against agreed response times.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I designed an automated monitoring system for HR cases.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>The system tracked service requests against agreed deadlines.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Teams met more service deadlines and reported on cases more accurately.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Total Rewards</span>
+                <span aria-hidden="true">08</span>
+              </div>
+              <h3 id="compensation-title">Total Rewards Data Quality</h3>
+              <p class="project-company">Infosys BPM</p>
+              <p class="project-result">
+                <strong>Rewards</strong>
+                Additional checks helped keep compensation records accurate.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="compensation-case" aria-describedby="compensation-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="compensation-case" role="region" aria-labelledby="compensation-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Maintain reliable data for compensation and benefits administration.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I reviewed Total Rewards data for accuracy and consistency.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I introduced additional checks to validate records.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The checks helped teams maintain accurate compensation records.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">HR Transformation</span>
+                <span aria-hidden="true">09</span>
+              </div>
+              <h3 id="global-onboarding-title">Global Process Optimization Project</h3>
+              <p class="project-company">BAE Systems Digital Intelligence</p>
+              <p class="project-result">
+                <strong>Global</strong>
+                Shared services teams onboarded new hires more quickly.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="global-onboarding-case" aria-describedby="global-onboarding-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="global-onboarding-case" role="region" aria-labelledby="global-onboarding-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Shorten the time it took shared services teams to process new hires.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I worked with shared services teams in the UK and US.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>Together we redesigned the onboarding workflows.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The revised workflow shortened onboarding processing time.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Governance &amp; Compliance</span>
+                <span aria-hidden="true">10</span>
+              </div>
+              <h3 id="sap-validation-title">SAP HR Data Quality</h3>
+              <p class="project-company">BAE Systems Digital Intelligence</p>
+              <p class="project-result">
+                <strong>SAP HR</strong>
+                Regular reviews supported accurate employee records.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="sap-validation-case" aria-describedby="sap-validation-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="sap-validation-case" role="region" aria-labelledby="sap-validation-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Keep employee information in SAP HR accurate and up to date.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I led regular reviews of HR data.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I checked employee records in SAP HR for accuracy.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>These reviews supported reliable records and helped teams prepare for audits.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">HR Transformation</span>
+                <span aria-hidden="true">11</span>
+              </div>
+              <h3 id="service-continuity-title">Regional HR Service Continuity</h3>
+              <p class="project-company">BAE Systems Digital Intelligence</p>
+              <p class="project-result">
+                <strong>Continuity</strong>
+                Teams maintained HR services during a period of change.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="service-continuity-case" aria-describedby="service-continuity-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="service-continuity-case" role="region" aria-labelledby="service-continuity-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Keep day-to-day HR support available during a regional transition.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I supported regional teams with employee records management.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I helped keep HR information available to the teams providing employee support.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Employees continued to receive HR services during the transition.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">HR Transformation</span>
+                <span aria-hidden="true">12</span>
+              </div>
+              <h3 id="work-instructions-title">Knowledge Sharing Champion</h3>
+              <p class="project-company">BAE Systems Digital Intelligence</p>
+              <p class="project-result">
+                Global HR Operations teams adopted common work instructions.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="work-instructions-case" aria-describedby="work-instructions-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="work-instructions-case" role="region" aria-labelledby="work-instructions-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Standardise HR procedures across global operations teams.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I updated the work instructions used by HR Operations.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I created quick-reference guides to accompany the instructions.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Global HR Operations teams adopted the materials to standardise their procedures.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">HR Transformation</span>
+                <span aria-hidden="true">13</span>
+              </div>
+              <h3 id="records-title">Tenant and Employee Records</h3>
+              <p class="project-company">Aneka Retail</p>
+              <p class="project-result">
+                <strong>Records</strong>
+                Staff could find tenant and employee documents faster.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="records-case" aria-describedby="records-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="records-case" role="region" aria-labelledby="records-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Make tenant and employee records quicker to retrieve.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I streamlined document management for both types of records.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I maintained a central set of documents and correspondence for use across departments.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The changes reduced the time staff spent retrieving documents.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Analytics</span>
+                <span aria-hidden="true">14</span>
+              </div>
+              <h3 id="templates-title">HR and Leasing Reporting Templates</h3>
+              <p class="project-company">Aneka Retail</p>
+              <p class="project-result">
+                The team improved productivity and accuracy in HR and leasing reports.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="templates-case" aria-describedby="templates-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="templates-case" role="region" aria-labelledby="templates-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Improve productivity and accuracy in HR and leasing reporting.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I introduced new versions of the team’s reporting templates.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>The revised templates covered both HR and leasing operations.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Team productivity and accuracy improved.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Governance &amp; Compliance</span>
+                <span aria-hidden="true">15</span>
+              </div>
+              <h3 id="hr-coordination-title">HR Coordination and Operational Compliance</h3>
+              <p class="project-company">Aneka Retail</p>
+              <p class="project-result">
+                Management recognised proactive support for HR and compliance work.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="hr-coordination-case" aria-describedby="hr-coordination-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="hr-coordination-case" role="region" aria-labelledby="hr-coordination-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Support retail staff while meeting operational compliance requirements.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I helped coordinate staff records, leave and onboarding for retail employees.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I worked with HR and Finance to maintain accurate staff records.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Management recognised my proactive support for HR coordination and operational compliance.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">HR Transformation</span>
+                <span aria-hidden="true">16</span>
+              </div>
+              <h3 id="regional-handbook-title">Regional HR Handbook and Process Guide</h3>
+              <p class="project-company">Aker Solutions Malaysia</p>
+              <p class="project-result">
+                <strong>APAC</strong>
+                A shared framework gave teams a common reference for HR processes.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="regional-handbook-case" aria-describedby="regional-handbook-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="regional-handbook-case" role="region" aria-labelledby="regional-handbook-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Establish consistent HR guidance for a regional office.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I led the development of an HR handbook and an SAP HR process guide.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I worked with legal and consulting partners to address compliance requirements.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The project established a common HR framework for Asia Pacific.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Automation</span>
+                <span aria-hidden="true">17</span>
+              </div>
+              <h3 id="benefit-automation-title">Benefits Administration Automation</h3>
+              <p class="project-company">Aker Solutions Malaysia</p>
+              <p class="project-result">
+                Automation reduced manual work and helped keep benefits data accurate.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="benefit-automation-case" aria-describedby="benefit-automation-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="benefit-automation-case" role="region" aria-labelledby="benefit-automation-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Reduce repetitive work in benefits administration.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I implemented automation in SAP.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>The system handled benefits updates that previously required manual work.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The change reduced manual processing and supported consistent data quality across the region.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Total Rewards</span>
+                <span aria-hidden="true">18</span>
+              </div>
+              <h3 id="benefits-title">Employee Benefits Guidance</h3>
+              <p class="project-company">Aker Solutions Malaysia</p>
+              <p class="project-result">
+                Clearer guidance helped teams apply benefits policies consistently.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="benefits-case" aria-describedby="benefits-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="benefits-case" role="region" aria-labelledby="benefits-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Make benefits policies easier to understand.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I developed written guidance for Asia Pacific operations.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>I organised policy information into guidelines for external and contract employees.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>The guidance improved policy clarity and supported compliance across the region.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-summary">
+              <div class="project-meta">
+                <span class="tag">Employee Experience</span>
+                <span aria-hidden="true">19</span>
+              </div>
+              <h3 id="knowledge-transfer-title">HR Operations Knowledge Transfer</h3>
+              <p class="project-company">Aker Solutions Malaysia</p>
+              <p class="project-result">
+                New HR staff gained a clearer understanding of regional processes.
+              </p>
+              <button type="button" class="case-toggle" aria-expanded="false"
+                aria-controls="knowledge-transfer-case" aria-describedby="knowledge-transfer-title">Explore Case Study</button>
+            </div>
+            <div class="case-study" id="knowledge-transfer-case" role="region" aria-labelledby="knowledge-transfer-title">
+              <div>
+                <dl>
+                  <div>
+                    <dt>Business Challenge</dt>
+                    <dd>Help new HR Operations staff understand regional processes and deliver consistent service.</dd>
+                  </div>
+                  <div>
+                    <dt>My Contribution</dt>
+                    <dd>I developed training and onboarding documentation for new staff.</dd>
+                  </div>
+                  <div>
+                    <dt>Solution</dt>
+                    <dd>The onboarding materials explained regional processes to new team members.</dd>
+                  </div>
+                  <div>
+                    <dt>Business Impact</dt>
+                    <dd>Staff understood regional processes better, and service became more consistent.</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="expertise">
+        <div class="kicker">06 / Expertise</div>
+        <h2>What I bring.</h2>
+        <div class="tiles">
+          <article class="tile">
+            <h3>People services</h3>
+            <div class="skills">
+              <span class="skill">Employee lifecycle</span>
+              <span class="skill">Total Rewards</span>
+              <span class="skill">HR case management</span>
+              <span class="skill">Payroll inputs</span>
+              <span class="skill">Benefits administration</span>
+            </div>
+          </article>
+
+          <article class="tile">
+            <h3>HR technology</h3>
+            <div class="skills">
+              <span class="skill">Workday HCM</span>
+              <span class="skill">SAP HR</span>
+              <span class="skill">SAP SuccessFactors</span>
+              <span class="skill">ServiceNow</span>
+              <span class="skill">Excel automation</span>
+            </div>
+          </article>
+
+          <article class="tile">
+            <h3>Operational excellence</h3>
+            <div class="skills">
+              <span class="skill">Process improvement</span>
+              <span class="skill">Data validation</span>
+              <span class="skill">SLA &amp; KPI monitoring</span>
+              <span class="skill">Audit support</span>
+              <span class="skill">SOPs</span>
+              <span class="skill">Stakeholder management</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="kicker">07 / Education &amp; learning</div>
+        <h2>Always improving.</h2>
+        <div class="edu-grid">
+          <article class="tile">
+            <div class="tag">2016 — 2020</div>
+            <h3>Bachelor of International Business Management (Honours)</h3>
+            <p>Universiti Utara Malaysia · CGPA 3.49</p>
+            <p>Languages: English and Bahasa Melayu (fluent)</p>
+          </article>
+
+          <article class="tile">
+            <h3>Selected certifications</h3>
+            <p>HR Metrics &amp; Workforce Analytics<br>Workday HCM Core Fundamentals<br>Stakeholder &amp; Change Management in Operations<br>Advanced Payroll Management &amp; Compliance</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <div class="kicker">08 / Connect</div>
+          <h2>Let's connect.</h2>
+          <p>Let’s build simpler, more reliable and scalable people operations together.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="https://www.linkedin.com/in/aminyusrie/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+          <button class="btn" type="button" onclick="window.print()" style="background:var(--card)">Print / Save PDF</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <span>© <span id="year">2026</span> Amin Yahya</span>
+        <span>Personal portfolio · Malaysia</span>
+      </div>
+    </footer>
+
+    <script>
+      // The theme is stored locally in this browser; no data is sent anywhere.
+      const toggle = document.getElementById('theme');
+      let dark = document.body.classList.contains('dark');
+
+      function applyTheme() {
+        document.body.classList.toggle('dark', dark);
+        toggle.textContent = dark ? 'Light mode' : 'Dark mode';
+        toggle.setAttribute('aria-label', 'Switch to ' + toggle.textContent.toLowerCase());
+      }
+
+      applyTheme();
+
+      toggle.addEventListener('click', () => {
+        dark = !dark;
+        applyTheme();
+
+        try {
+          localStorage.setItem('amin-theme', dark ? 'dark' : 'light')
+        } catch (e) {}
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Without JavaScript, the full lists stay readable and the buttons stay hidden.
+      document.querySelectorAll('#experience .job-toggle').forEach((button) => {
+        button.hidden = false;
+
+        button.addEventListener('click', () => {
+          const isOpen = button.getAttribute('aria-expanded') === 'true';
+          button.setAttribute('aria-expanded', String(!isOpen));
+          button.textContent = isOpen ? 'View Responsibilities' : 'Hide Responsibilities';
+        });
+      });
+
+      const projectsSection = document.getElementById('projects');
+      const projects = projectsSection.querySelectorAll('.project');
+      const filters = projectsSection.querySelectorAll('.project-filters button');
+      const projectCount = projectsSection.querySelector('.project-count');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      function setCaseOpen(project, open) {
+        const button = project.querySelector('.case-toggle');
+        project.classList.toggle('is-open', open);
+        button.setAttribute('aria-expanded', String(open));
+        button.textContent = open ? 'Close Case Study' : 'Explore Case Study';
+      }
+
+      projects.forEach((project) => {
+        const button = project.querySelector('.case-toggle');
+        button.addEventListener('click', () => {
+          // Keep one reading panel open so the selected card is unambiguous.
+          const current = projectsSection.querySelector('.is-open');
+          if (current) setCaseOpen(current, false);
+          if (current === project) return;
+
+          setCaseOpen(project, true);
+          if (button.getBoundingClientRect().bottom > window.innerHeight - 220) {
+            button.scrollIntoView({ block: 'center' });
+          }
+        });
+      });
+
+      filters.forEach((filter) => {
+        filter.addEventListener('click', () => {
+          if (filter.getAttribute('aria-pressed') === 'true') return;
+          filters.forEach((item) => {
+            item.setAttribute('aria-pressed', String(item === filter));
+          });
+
+          // Match the visible category labels so the card and its filter stay in sync.
+          const category = filter.textContent;
+          let shown = 0;
+          projects.forEach((project) => {
+            if (project.classList.contains('is-open')) setCaseOpen(project, false);
+            project.hidden = category !== 'All' && project.querySelector('.tag').textContent !== category;
+            if (project.hidden) return;
+
+            const summary = project.querySelector('.project-summary');
+            reveal(summary, Math.min(shown, 3) * 25, 240);
+            shown++;
+          });
+          projectCount.textContent = shown + ' of ' + projects.length + ' projects';
+        });
+      });
+
+      // With JavaScript disabled, all case studies remain readable.
+      projectsSection.classList.add('projects-ready');
+
+      // A single scroll update controls the progress line, navigation and return link.
+      const progress = document.querySelector('.scroll-progress');
+      const backToTop = document.querySelector('.back-to-top');
+      const destinations = Array.from(document.querySelectorAll('nav a'), (link) => ({
+        link,
+        section: document.querySelector(link.hash)
+      }));
+      let activeLink = null;
+      let scrollPending = false;
+
+      function updateReadingPosition() {
+        scrollPending = false;
+        const distance = document.documentElement.scrollHeight - window.innerHeight;
+        const fraction = distance > 0 ? Math.min(1, Math.max(0, window.scrollY / distance)) : 0;
+        const readingLine = Math.max(96, Math.min(window.innerHeight * 0.28, 220));
+
+        // The contact section is too short to reach the reading line on larger screens.
+        const current = distance - window.scrollY < 2
+          ? destinations[destinations.length - 1]
+          : destinations.find(({ section }) => {
+              const bounds = section.getBoundingClientRect();
+              return bounds.top <= readingLine && bounds.bottom > readingLine;
+            });
+
+        progress.style.transform = 'scaleX(' + fraction + ')';
+        backToTop.classList.toggle('is-visible', window.scrollY > Math.min(500, window.innerHeight * 0.75));
+
+        const link = current ? current.link : null;
+        if (link !== activeLink) {
+          if (activeLink) activeLink.removeAttribute('aria-current');
+          if (link) link.setAttribute('aria-current', 'location');
+          activeLink = link;
+        }
+      }
+
+      function scheduleReadingUpdate() {
+        if (scrollPending) return;
+        scrollPending = true;
+        requestAnimationFrame(updateReadingPosition);
+      }
+
+      window.addEventListener('scroll', scheduleReadingUpdate, { passive: true });
+      window.addEventListener('resize', scheduleReadingUpdate);
+      if ('ResizeObserver' in window) {
+        // Expanding a job or filtering projects changes the page length without scrolling.
+        new ResizeObserver(scheduleReadingUpdate).observe(document.body);
+      }
+      updateReadingPosition();
+
+      // No element starts hidden. Browsers without animation support show the final page.
+      function reveal(element, delay = 0, duration = 420) {
+        if (reduceMotion.matches || !element.animate) return;
+        element.animate(
+          [{ opacity: 0.15, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }],
+          { id: 'portfolio-entry', duration, delay, easing: 'ease-out', fill: 'backwards' }
+        );
+      }
+
+      function countAchievement(element) {
+        // Animate the public career totals, including the plus sign on years of experience.
+        const match = element.textContent.trim().match(/^(\d+)(\+?)$/);
+        if (!match || reduceMotion.matches) return;
+
+        const total = Number(match[1]);
+        const suffix = match[2];
+        const frame = document.createElement('span');
+        frame.className = 'count-frame';
+        frame.setAttribute('aria-hidden', 'true');
+        element.append(frame);
+        element.classList.add('is-counting');
+        const start = performance.now();
+
+        function tick(now) {
+          const elapsed = Math.max(0, now - start);
+          if (elapsed >= 800 || reduceMotion.matches) {
+            frame.remove();
+            element.classList.remove('is-counting');
+            return;
+          }
+          const eased = 1 - Math.pow(1 - elapsed / 800, 3);
+          frame.dataset.value = Math.floor(total * eased) + suffix;
+          requestAnimationFrame(tick);
+        }
+
+        tick(start);
+      }
+
+      if ('IntersectionObserver' in window) {
+        const figures = '.metric strong';
+        const blocks = '.metric, .section-head, .section > h2, .about, .tile, .value-panel, ' +
+          '.job, .projects-heading, .project-summary, .contact';
+        const observer = new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            const element = entry.target;
+            observer.unobserve(element);
+            if (element.matches(figures)) {
+              countAchievement(element);
+            } else {
+              reveal(element);
+            }
+          }
+        });
+
+        document.querySelectorAll(blocks + ', ' + figures).forEach((element) => observer.observe(element));
+      }
+
+      reduceMotion.addEventListener('change', () => {
+        if (!reduceMotion.matches || !document.getAnimations) return;
+        document.getAnimations().forEach((animation) => {
+          if (animation.id === 'portfolio-entry') animation.finish();
+        });
+      });
+    </script>
+  </body>
+</html>
